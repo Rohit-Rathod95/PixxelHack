@@ -1,0 +1,90 @@
+
+.register-page {
+  min-height: 100vh;
+  padding: 60px 20px;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+}
+
+.register-heading {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #00f5ff;
+}
+
+.register-form {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  position: relative;
+}
+
+.input-group input,
+.input-group select {
+  padding: 12px 18px;
+  border: 2px solid #00f5ff;
+  border-radius: 10px;
+  background: transparent;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+  width: 100%;
+  appearance: none;
+  cursor: pointer;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #fff;
+  background: #0a0a1a;
+}
+
+.register-form option {
+  background: #0f0f1a;
+  color: white;
+}
+
+.input-group::after {
+  content: '▼';
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #00f5ff;
+  pointer-events: none;
+}
+
+.register-button {
+  padding: 14px;
+  background: transparent;
+  border: 2px solid #00f5ff;
+  color: #00f5ff;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-transform: uppercase;
+}
+
+.glitch-button:hover {
+  animation: glitch 0.6s infinite;
+}
+
+@keyframes glitch {
+  0% { transform: translate(0); }
+  20% { transform: translate(-2px, 2px); }
+  40% { transform: translate(2px, -2px); }
+  60% { transform: translate(-2px, 2px); }
+  80% { transform: translate(2px, -2px); }
+  100% { transform: translate(0); }
+}

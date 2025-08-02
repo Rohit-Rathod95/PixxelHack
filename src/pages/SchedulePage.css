@@ -1,0 +1,124 @@
+.schedule-page {
+  padding: 3rem 2rem;
+  background-color: transparent;
+  color: white;
+  min-height: 100vh;
+}
+
+.schedule-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: #ffcc00;
+}
+
+.schedule-day {
+  margin-bottom: 2rem;
+}
+
+.day-heading {
+  font-size: 2rem;
+  color: #00bfff;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #00bfff;
+  padding-bottom: 0.5rem;
+}
+
+.event-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.event-item {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+  background: transparent;
+  border-radius: 10px;
+  padding: 1rem;
+  transition: background 0.3s ease;
+}
+
+.event-item:hover {
+  background: #2a2a2a;
+}
+
+.event-time {
+  font-weight: bold;
+  min-width: 80px;
+  color: #ffcc00;
+}
+
+.event-details {
+  flex-grow: 1;
+}
+
+.event-title {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.event-description {
+  margin: 4px 0 0;
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+.featured-heading {
+  margin-top: 4rem;
+  text-align: center;
+  font-size: 2rem;
+  color: #ff69b4;
+}
+/* === Glitch on Hover for Schedule Title === */
+
+.schedule-title.glitch-hover {
+  position: relative;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: white;
+}
+
+.schedule-title.glitch-hover::before,
+.schedule-title.glitch-hover::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  color: #e4bc1a;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.schedule-title.glitch-hover:hover::before {
+  color: #e4bc1a;
+  top: -2px;
+  animation: glitchScheduleTop 1.2s infinite linear;
+  opacity: 1;
+}
+
+.schedule-title.glitch-hover:hover::after {
+  color: #f8e081;
+  top: 2px;
+  animation: glitchScheduleBottom 1.2s infinite linear;
+  opacity: 1;
+}
+
+@keyframes glitchScheduleTop {
+  0% { clip-path: inset(0 0 80% 0); transform: translate(-2px, -2px); }
+  20% { clip-path: inset(10% 0 70% 0); transform: translate(2px, 2px); }
+  40% { clip-path: inset(20% 0 60% 0); transform: translate(-2px, 2px); }
+  60% { clip-path: inset(30% 0 50% 0); transform: translate(2px, -2px); }
+  80% { clip-path: inset(40% 0 40% 0); transform: translate(0px, 2px); }
+  100% { clip-path: inset(0 0 80% 0); transform: translate(0); }
+}
+
+@keyframes glitchScheduleBottom {
+  0% { clip-path: inset(60% 0 0 0); transform: translate(2px, 2px); }
+  20% { clip-path: inset(70% 0 10% 0); transform: translate(-2px, -2px); }
+  40% { clip-path: inset(80% 0 0 0); transform: translate(2px, -2px); }
+  60% { clip-path: inset(70% 0 10% 0); transform: translate(-2px, 2px); }
+  80% { clip-path: inset(60% 0 0 0); transform: translate(0px, -2px); }
+  100% { clip-path: inset(60% 0 0 0); transform: translate(0); }
+}

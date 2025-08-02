@@ -1,0 +1,110 @@
+/* src/styles/HomePage.css */
+
+.home-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-content {
+  z-index: 1;
+  position: relative;
+  margin-top: 100px;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  color: white;
+}
+
+.subtitle {
+  margin-top: 1rem;
+  font-size: 1.3rem;
+  color: #ccc;
+}
+
+.cta-button {
+  margin-top: 2rem;
+  background: #ff00cc;
+  color: white;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  animation: pulse 2s infinite;
+  box-shadow: 0 0 12px #ff00cc;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); box-shadow: 0 0 12px #ff00cc; }
+  50% { transform: scale(1.05); box-shadow: 0 0 25px #ff00cc; }
+  100% { transform: scale(1); box-shadow: 0 0 12px #ff00cc; }
+}
+
+/* Floating SVG Icons */
+.floating-icons {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.floating-icon {
+  position: absolute;
+  width: 50px;
+  opacity: 0.6; /* ✅ More visible but still subtle */
+  filter: drop-shadow(0 0 6px #ffffff44); /* Optional: adds glow effect */
+  animation: floatY 6s ease-in-out infinite;
+  transition: transform 0.3s ease;
+}
+
+.floating-icon:hover {
+  transform: scale(1.1);
+  opacity: 1;
+  filter: drop-shadow(0 0 12px #fff);
+}
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+/* Individual icon positions and delays */
+.icon1 {
+  top: 15%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.icon2 {
+  top: 25%;
+  left: 80%;
+  animation-delay: 2s;
+  width: 60px;
+}
+
+.icon3 {
+  top: 60%;
+  left: 20%;
+  animation-delay: 1s;
+  width: 40px;
+}
+
+.icon4 {
+  top: 75%;
+  left: 85%;
+  animation-delay: 3s;
+  width: 45px;
+}
